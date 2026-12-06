@@ -1,4 +1,4 @@
-# ENSE 375 Lab 4 – Hockey League Simulator
+# Hockey League Simulator
 
 ## Overview
 A Java application that simulates games between the **Original Six NHL teams**.
